@@ -1,0 +1,64 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,
+body {
+  background-color: black;
+  color: white;
+}
+/* grid layout for movie */
+ul {
+  display: grid;
+  padding: 10px;
+  grid-row: auto;
+  list-style: none;
+}
+.container{
+  margin:10px 20px;
+}
+.movies {
+  padding: 20px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+}
+.container button{
+  background-color: rgb(11, 55, 150);
+  margin: 20px 20px;
+  color: white;
+  height: 40px;
+  width: 100px;
+  border-radius:23px;
+  border: none;
+}
+.movies img{
+  height: 300px;
+  width: 75%;
+  object-fit: cover;
+  margin-top: 50px;
+  margin-bottom: 50px;
+  border: rgba(128, 128, 128, 0.811);
+  border-radius: 10%;
+  cursor: pointer;
+}
+#title{
+list-style-type:none;
+}
+#year{
+
+}
+#rating{
+
+}
+#genre{
+
+}
+.container input{
+  height: 30px;
+  width: 30%;
+}
+.container input::placeholder{
+  color: gray;
+  font-weight: 100;
+}
